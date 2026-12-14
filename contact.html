@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact LUNARA using our simple message form.">
+  <title>Contact Us | LUNARA Jewelry & Accessories</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/forms.js" defer></script>
+</head>
+<body>
+  <div class="top-message">Little details make every day special <span>✦</span> Welcome to LUNARA</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Lunara home"><img src="images/logo.svg" alt="LUNARA Jewelry and Accessories logo"></a>
+      <button class="menu-button" id="menuButton" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNavigation" type="button"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNavigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.php">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="current" aria-current="page">Contact</a>
+        <a class="nav-register" href="register.html">Sign Up <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro container"><div><p class="small-label">WE WOULD LOVE TO HEAR FROM YOU</p><h1>Let’s <em>talk.</em></h1><p>Questions about an accessory? Send us a message using the form below.</p></div><img src="images/story-ring.webp" alt="Gold ring and small jewelry pendant"></section>
+    <section class="container section form-layout"><div class="form-side"><p class="small-label">GET IN TOUCH</p><h2>Say <em>hello.</em></h2><p>Use our contact form to share a question or feedback. Your message will be saved for this class project.</p><div class="form-side-image"><img src="images/jewelry-box.webp" alt="Ring in a velvet jewelry box"></div></div>
+      <div class="form-card"><h2>Send a Message</h2><p>Complete the fields and press Send Message.</p><div class="notice form-status" id="formStatus" role="status" hidden></div>
+        <form id="contactForm" action="php/contact.php" method="post" novalidate>
+          <div class="field-row"><div class="field"><label for="contactName">Full Name *</label><input id="contactName" name="full_name" type="text" maxlength="100" autocomplete="name" placeholder="Your name" required></div><div class="field"><label for="contactEmail">Email Address *</label><input id="contactEmail" name="email" type="email" maxlength="190" autocomplete="email" placeholder="you@example.com" required></div></div>
+          <div class="field"><label for="contactSubject">Subject *</label><select id="contactSubject" name="subject" required><option value="">Choose a subject</option><option value="Product Question">Product Question</option><option value="Order Question">Order Question</option><option value="Feedback">Feedback</option><option value="Other">Other</option></select></div>
+          <div class="field"><label for="contactMessage">Message *</label><textarea id="contactMessage" name="message" rows="6" minlength="10" maxlength="2000" placeholder="Write your message here..." required></textarea></div>
+          <p class="field-error" id="contactError" aria-live="polite"></p><button class="button button-dark submit-button" type="submit">Send Message ↗</button>
+        </form>
+      </div></section>
+    <section class="container section contact-options"><div class="section-heading"><div><p class="small-label">USEFUL INFORMATION</p><h2>Ways to <em>explore.</em></h2></div></div>
+      <table class="info-table contact-table"><thead><tr><th scope="col">For</th><th scope="col">Where to go</th></tr></thead><tbody><tr><td>Product questions</td><td><a href="products.php">Visit our product collection ↗</a></td></tr><tr><td>Store information</td><td><a href="about.html">Read About Us ↗</a></td></tr><tr><td>Create a demo account</td><td><a href="register.html">Open the registration form ↗</a></td></tr></tbody></table>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand"><a href="index.html" class="footer-logo">LUNARA <span>✦</span></a><p>Jewelry & Accessories</p><p>Little pieces that make your style shine.</p></div>
+      <div class="footer-links"><h3>Quick Links</h3><a href="index.html">Home</a><a href="products.php">Products</a><a href="categories.html">Categories</a><a href="about.html">About Us</a></div>
+      <div class="footer-links"><h3>Help & Information</h3><a href="contact.html">Contact Us</a><a href="register.html">Register</a><a href="dashboard.php">Product Dashboard</a><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Style Inspiration ↗</a></div>
+      <div class="footer-message"><h3>Stay Inspired</h3><p>Explore our accessories and find ideas for your next look.</p><a href="contact.html" class="footer-contact">Get in touch ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><p>© 2026 LUNARA. All rights reserved.</p><p>Made with care and a little sparkle ✦</p></div>
+  </footer>
+</body>
+</html>

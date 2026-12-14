@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lunara is a jewelry and accessories store with bracelets, rings, earrings, necklaces, and more.">
+  <title>Home | LUNARA Jewelry & Accessories</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="top-message">Little details make every day special <span>✦</span> Welcome to LUNARA</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Lunara home">
+        <img src="images/logo.svg" alt="Lunara Jewelry and Accessories logo">
+      </a>
+
+      <button class="menu-button" id="menuButton" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNavigation" type="button">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNavigation" aria-label="Main navigation">
+        <a href="index.html" class="current" aria-current="page">Home</a>
+        <a href="products.php">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-register" href="register.html">Sign Up <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="hero">
+      <div class="hero-text">
+        <p class="small-label"><span class="line"></span> NEW SEASON COLLECTION</p>
+        <h1>A little sparkle.<br><em>A lot of you.</em></h1>
+        <p class="hero-description">Beautiful jewelry and accessories for your everyday style. Find the little pieces that make your look feel complete.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="products.php">Explore Collection <span>↗</span></a>
+          <a class="text-link" href="about.html">Get to know us <span>↗</span></a>
+        </div>
+        <div class="hero-bottom"><span class="star-icon">✳</span><span>Simple pieces, lovely moments.</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Jewelry collection slideshow">
+        <div class="slides" id="slideshow">
+          <div class="slide active"><img src="images/hero-model.webp" alt="Woman wearing gold earrings and rings"></div>
+          <div class="slide"><img src="images/jewelry-box.webp" alt="Gold ring in a velvet jewelry box"></div>
+          <div class="slide"><img src="images/category-necklaces.svg" alt="Gold necklace with a heart pendant"></div>
+        </div>
+        <span class="visual-stamp">LUNARA<br><small>EVERYDAY BEAUTY</small></span>
+        <div class="slider-controls">
+          <button type="button" id="previousSlide" aria-label="Previous image">←</button>
+          <div class="slide-dots" id="slideDots">
+            <button class="dot active" type="button" data-slide="0" aria-label="Show image 1" aria-current="true"></button>
+            <button class="dot" type="button" data-slide="1" aria-label="Show image 2"></button>
+            <button class="dot" type="button" data-slide="2" aria-label="Show image 3"></button>
+          </div>
+          <button type="button" id="nextSlide" aria-label="Next image">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefits-row">
+        <div><span class="benefit-icon">✧</span><span>Thoughtful Designs</span></div>
+        <div><span class="benefit-icon">♡</span><span>Made for Everyday</span></div>
+        <div><span class="benefit-icon">✦</span><span>Find Your Style</span></div>
+        <div><span class="benefit-icon">◇</span><span>Lovely Little Details</span></div>
+      </div>
+    </section>
+
+    <section class="section container collections-section">
+      <div class="section-heading">
+        <div>
+          <p class="small-label">FIND YOUR FAVORITES</p>
+          <h2>Shop by <em>Category</em></h2>
+        </div>
+        <a class="text-link" href="categories.html">View all categories <span>↗</span></a>
+      </div>
+      <div class="category-list">
+        <a class="category-card" href="categories.html"><div class="category-photo"><img src="images/category-bracelets.svg" alt="Gold bracelet with a heart charm" loading="lazy"></div><div class="category-name"><span>Bracelets</span><span>↗</span></div></a>
+        <a class="category-card" href="categories.html"><div class="category-photo"><img src="images/category-rings.svg" alt="Gold rings with a gemstone" loading="lazy"></div><div class="category-name"><span>Rings</span><span>↗</span></div></a>
+        <a class="category-card" href="categories.html"><div class="category-photo"><img src="images/category-earrings.svg" alt="Gold hoop earrings" loading="lazy"></div><div class="category-name"><span>Earrings</span><span>↗</span></div></a>
+        <a class="category-card" href="categories.html"><div class="category-photo"><img src="images/category-necklaces.svg" alt="Heart pendant necklace" loading="lazy"></div><div class="category-name"><span>Necklaces</span><span>↗</span></div></a>
+        <a class="category-card" href="categories.html"><div class="category-photo"><img src="images/category-accessories.svg" alt="Jewelry accessories and a jewelry box" loading="lazy"></div><div class="category-name"><span>Accessories</span><span>↗</span></div></a>
+      </div>
+    </section>
+
+    <section class="story-banner container">
+      <div class="story-image"><img src="images/story-ring.webp" alt="Gold ring and small pendant on a cream stone" loading="lazy"></div>
+      <div class="story-copy">
+        <p class="small-label">A LITTLE ABOUT US</p>
+        <h2>Jewelry that feels<br><em>like you.</em></h2>
+        <p>At LUNARA, we love accessories that are simple, elegant, and easy to wear. We believe small details can make an ordinary day feel special.</p>
+        <a class="button button-outline" href="about.html">Discover Our Story <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section container inspiration-section">
+      <div class="section-heading center-heading">
+        <p class="small-label">LITTLE THINGS TO LOVE</p>
+        <h2>Our <em>Style Inspiration</em></h2>
+        <p>Discover everyday looks and the accessories that go with them.</p>
+      </div>
+      <div class="inspiration-cards">
+        <div class="inspiration-card"><img src="images/jewelry-box.webp" alt="Simple gold ring displayed in a soft jewelry box" loading="lazy"><h3>Timeless Rings</h3><p>Small details, beautiful style.</p></div>
+        <div class="inspiration-card"><img src="images/necklace-photo.webp" alt="Gold necklace with a delicate pendant" loading="lazy"><h3>Delicate Necklaces</h3><p>Perfect for your daily look.</p></div>
+        <div class="inspiration-card"><img src="images/category-earrings.svg" alt="Pair of minimalist hoop earrings" loading="lazy"><h3>Everyday Earrings</h3><p>A lovely finish for any outfit.</p></div>
+      </div>
+    </section>
+
+    <section class="closing-banner">
+      <div class="container closing-inner"><div><p class="small-label">DISCOVER YOUR FAVORITES</p><h2>Your style. Your story.</h2><p>Find something beautiful for every occasion.</p></div><a class="button button-light" href="products.php">Browse Products <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand"><a href="index.html" class="footer-logo">LUNARA <span>✦</span></a><p>Jewelry & Accessories</p><p>Little pieces that make your style shine.</p></div>
+      <div class="footer-links"><h3>Quick Links</h3><a href="index.html">Home</a><a href="products.php">Products</a><a href="categories.html">Categories</a><a href="about.html">About Us</a></div>
+      <div class="footer-links"><h3>Help & Information</h3><a href="contact.html">Contact Us</a><a href="register.html">Register</a><a href="dashboard.php">Product Dashboard</a><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Style Inspiration ↗</a></div>
+      <div class="footer-message"><h3>Stay Inspired</h3><p>Explore our accessories and find ideas for your next look.</p><a href="contact.html" class="footer-contact">Get in touch ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><p>© 2026 LUNARA. All rights reserved.</p><p>Made with care and a little sparkle ✦</p></div>
+  </footer>
+</body>
+</html>

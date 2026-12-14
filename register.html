@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a demonstration LUNARA account for the web development project.">
+  <title>Sign Up | LUNARA Jewelry & Accessories</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/forms.js" defer></script>
+</head>
+<body>
+  <div class="top-message">Little details make every day special <span>✦</span> Welcome to LUNARA</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Lunara home"><img src="images/logo.svg" alt="LUNARA Jewelry and Accessories logo"></a>
+      <button class="menu-button" id="menuButton" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNavigation" type="button"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNavigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.php">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-register" href="register.html">Sign Up <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section signup-layout">
+      <div class="signup-visual"><img src="images/about-portrait.webp" alt="Elegant jewelry portrait"><div class="signup-image-text"><p class="small-label">JOIN LUNARA</p><h2>A little sparkle<br><em>starts here.</em></h2><p>Get to know our jewelry and accessories.</p></div></div>
+      <div class="form-card signup-card"><p class="small-label">WELCOME TO LUNARA</p><h1>Create an <em>Account.</em></h1><p>Fill in the form below to register. This is a demonstration account for our student website.</p><div class="notice form-status" id="formStatus" role="status" hidden></div>
+        <form id="registerForm" action="php/register.php" method="post" novalidate>
+          <div class="field"><label for="registerName">Full Name *</label><input id="registerName" name="full_name" type="text" placeholder="Your full name" maxlength="100" autocomplete="name" required></div>
+          <div class="field"><label for="registerEmail">Email Address *</label><input id="registerEmail" name="email" type="email" placeholder="you@example.com" maxlength="190" autocomplete="email" required></div>
+          <div class="field-row"><div class="field"><label for="registerPassword">Password *</label><input id="registerPassword" name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required></div><div class="field"><label for="confirmPassword">Confirm Password *</label><input id="confirmPassword" name="confirm_password" type="password" minlength="8" autocomplete="new-password" placeholder="Repeat password" required></div></div>
+          <p class="field-error" id="registerError" aria-live="polite"></p><button class="button button-dark submit-button" type="submit">Create Account ↗</button>
+        </form>
+        <p class="form-small">This class project does not include online orders or payments.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand"><a href="index.html" class="footer-logo">LUNARA <span>✦</span></a><p>Jewelry & Accessories</p><p>Little pieces that make your style shine.</p></div>
+      <div class="footer-links"><h3>Quick Links</h3><a href="index.html">Home</a><a href="products.php">Products</a><a href="categories.html">Categories</a><a href="about.html">About Us</a></div>
+      <div class="footer-links"><h3>Help & Information</h3><a href="contact.html">Contact Us</a><a href="register.html">Register</a><a href="dashboard.php">Product Dashboard</a><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Style Inspiration ↗</a></div>
+      <div class="footer-message"><h3>Stay Inspired</h3><p>Explore our accessories and find ideas for your next look.</p><a href="contact.html" class="footer-contact">Get in touch ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><p>© 2026 LUNARA. All rights reserved.</p><p>Made with care and a little sparkle ✦</p></div>
+  </footer>
+</body>
+</html>

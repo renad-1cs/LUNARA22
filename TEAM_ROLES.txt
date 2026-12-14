@@ -1,0 +1,38 @@
+LUNARA - Team Responsibilities (5 Students)
+
+Student 1 - Home Page and Store Identity
+Files: index.html, about.html, css/style.css, js/main.js, images/logo.svg,
+images/favicon.svg, homepage photographs, media/lunara-collection.mp4.
+Work: home page, About Us, shared header and footer, slideshow,
+logo/favicon, embedded video, Flexbox navigation and responsive base design.
+
+Student 2 - Database and Dashboard
+Files: database/lunara.sql, php/db.php, php/product_api.php, dashboard.php.
+Work: MySQL tables, 20 products, database connection, product CRUD,
+dashboard search, data retrieval for the details page, dashboard statistics.
+
+Student 3 - Products and Categories
+Files: products.php, categories.html, images/products/.
+Work: product cards, category collection, database product list,
+search, category filtering, sorting, CSS Grid, ordered and unordered lists.
+
+Student 4 - Product Details and Interaction
+Files: product-details.html, js/details.js.
+Work: dynamic product details, item information on click,
+product specification table, care-tip button and CSS hover effects.
+
+Student 5 - Contact and Registration
+Files: contact.html, register.html, js/forms.js, php/contact.php,
+php/register.php.
+Work: contact and registration forms, JavaScript validation,
+server-side validation, saving messages and demo accounts to MySQL,
+second information table and user feedback messages.
+
+Shared Team Work
+File: css/pages.css and integration of navigation on all pages.
+Every student checks their own pages on desktop, tablet and mobile.
+All five students help test links, images and integration.
+
+The original division had the database assigned to Student 5.
+For implementation order it is listed as Student 2 because other pages
+need the database. The assigned responsibilities themselves are unchanged.
